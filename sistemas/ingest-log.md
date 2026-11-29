@@ -293,3 +293,14 @@
   > - **Qué contiene:** nada aparte de un enlace a la subcarpeta `telegram/`. No hay notas sueltas en el inbox.
   > - **Para qué sirve:** es una página de navegación para llegar a lo que entra por Telegram. Por sí solo no tiene información.
   > - **Acción:** abrir `inbox/telegram/INDEX.md` y repasar lo que haya ahí sin procesar. Lo que lleve más de 7 días sin procesar se archiva o se borra.
+
+## 2026-11-28 04:30
+
+### `INDEX.md`
+- Movido a: `processed/INDEX_20261128_043013.md`
+- Tamaño: 93 chars
+- Resumen:
+  > - **Qué es:** el índice autogenerado de la carpeta `inbox` del vault, creado el 28/11/2026 a las 04:02.
+  > - **Contenido:** una sola subcarpeta, `telegram/`, con su propio índice. En la raíz de `inbox` no hay notas sueltas.
+  > - **Para qué sirve:** dejar enlazado lo que llega por Telegram hasta que se clasifique.
+  > - **Acción:** abrir `telegram/INDEX.md` y comprobar si hay documentos o mensajes sin procesar. Si los hay, pasarlos a su carpeta (finanzas, proyectos, parking) para que no se queden atascados en el inbox.
