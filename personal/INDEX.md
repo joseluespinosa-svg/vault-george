@@ -1,5 +1,5 @@
 # Índice — personal
-_Generado: 2026-11-28 04:02_
+_Generado: 2026-11-29 04:03_
 
 ## Subcarpetas
 - [[alquiler-ibiza/INDEX|alquiler-ibiza/]]
