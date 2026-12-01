@@ -315,3 +315,14 @@
   > - No trae contenido propio: solo enlaza a la subcarpeta `telegram/`, que tiene su propio índice.
   > - Sirve para moverse por el vault, sobre todo en Obsidian. No hay nada que decidir.
   > - Siguiente paso: abrir `inbox/telegram/INDEX.md` y ver si quedan documentos de Telegram sin procesar.
+
+## 2026-11-30 04:30
+
+### `INDEX.md`
+- Movido a: `processed/INDEX_20261130_043013.md`
+- Tamaño: 93 chars
+- Resumen:
+  > - Es el índice auto-generado de la carpeta `inbox` del vault, creado hoy (30/11) a las 04:02 por script.
+  > - Solo apunta a una subcarpeta, `telegram/`. No hay notas sueltas en el inbox.
+  > - Sirve para navegar: lo que entra por Telegram se guarda ahí antes de procesarlo.
+  > - Acción: ninguna en este archivo. Si queda algo sin procesar, estará en `telegram/INDEX`; se revisa en el barrido del viernes.
