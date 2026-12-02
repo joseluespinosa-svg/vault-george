@@ -1,26 +1,18 @@
-# Checkpoint — actualizado en tiempo real
-_2026-11-30 08:01_
+# Checkpoint última sesión
+_Guardado: 2026-12-01 08:02_
 
-## Última respuesta de George
-Lunes 30/11. Hostinger KVM 2 se renueva solo el 09/12, quedan 9 días.
+## Contexto activo
+- Ver conversación del día: /root/vault/conversaciones/2026-12-01.md
+- Trabajo activo: Formentera — Sacha Savines (18/04/2026)
+- Ferry mañana: IBZ→FOR 09:30, Caddy 9757MPX
 
-¿Ya quitaste la renovación automática? Responde sí o no.
+## Pendientes
+- [ ] Cobrar 50% restante a Sacha al finalizar trabajo (~700€)
+- [ ] Confirmar que Sacha recibió presupuesto PDF
+- [ ] Actualizar INDEX conversaciones si hay días nuevos
 
-## Contexto fijo
-- Conversa hoy: /root/vault/conversaciones/2026-11-30.md
+## Rutas clave
+- Vault: /root/vault/
 - Cerebro: /root/vault/cerebro/INDEX.md
-
-## Trabajo activo
-- Sacha Formentera, 18/04/2026
-- Ferry IBZ→FOR 09:30h, Caddy 9757MPX (embarque 09:00)
-- Presupuesto 1203: 1.399,97€ IVA incl.
-- Cobrado ~700€ | Pendiente ~700€ al finalizar
-- Archivo: /root/vault/proyectos/trabajos/formentera-sacha-savines-2026/trabajo.md
-
-## Pendientes críticos
-- [ ] Cobrar 50% restante a Sacha al terminar trabajo mañana
-- [ ] Confirmar recepción presupuesto PDF por Sacha
-- [ ] Actualizar INDEX conversaciones al final del día
-
-## Sistema
-- Hooks activos: UserPromptSubmit (cargar contexto) + PostToolUse (actualizar checkpoint) + Stop (resumen sesión)
+- Conversaciones: /root/vault/conversaciones/
+- Trabajo Sacha: /root/vault/proyectos/trabajos/formentera-sacha-savines-2026/trabajo.md
