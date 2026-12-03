@@ -1,5 +1,5 @@
 # Índice — proyectos/trabajos
-_Generado: 2026-12-01 04:02_
+_Generado: 2026-12-02 04:03_
 
 ## Subcarpetas
 - [[formentera-sacha-savines-2026/INDEX|formentera-sacha-savines-2026/]]
