@@ -348,3 +348,14 @@
   > - **Contenido:** solo enlaza a una subcarpeta, `telegram/`, con su propio índice. Aquí no hay notas.
   > - **Para qué sirve:** es el punto de entrada para encontrar lo que llega al vault, que ahora mismo es lo recibido por Telegram.
   > - **Siguiente paso:** abrir `inbox/telegram/INDEX.md` y pasar lo que quede pendiente a su carpeta (finanzas, proyectos o parking), para que nada se quede parado en el inbox.
+
+## 2026-12-03 04:30
+
+### `INDEX.md`
+- Movido a: `processed/INDEX_20261203_043012.md`
+- Tamaño: 93 chars
+- Resumen:
+  > - Índice autogenerado (03/12/2026 04:02) de la carpeta `inbox` del vault.
+  > - Solo hay una entrada: la subcarpeta `telegram/`, que tiene su propio índice. Aquí no hay notas sueltas.
+  > - Sirve para moverse por el vault: es donde entra lo que llega por Telegram antes de clasificarlo.
+  > - No hace falta tocar nada. Si se quiere comprobar algo, hay que revisar `telegram/INDEX` por si hay documentos sin procesar.

@@ -1,5 +1,5 @@
 # Índice — Obsidian Vault
-_Generado: 2026-12-02 04:03_
+_Generado: 2026-12-03 04:02_
 
 ## Notas
 - [[Untitled|Untitled]]
