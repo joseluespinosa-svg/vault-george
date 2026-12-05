@@ -62,3 +62,9 @@ No se reabren salvo que José Luis los traiga él.
 - Dividir habitación SA → APARCADO tras Ginés.
 - Madera armarios SA → APARCADO hasta posesión.
 - Mudarse a SA → HACER, cambio de método: DELEGAR en Karina el WhatsApp a Ginés (pendiente sí/no). Fuera de las 08:00 desde 27/11 (WhatsApp 21/11, llamada 23-24/11, nota de voz 25/11 sin "hecho").
+
+## Barrido 04/12/2026 (msg 9038)
+- Mudarse a SA → DELEGAR en Karina (propuesto 27/11 sin objeción, aplicado). Paso: José Luis reenvía a Karina el texto para Ginés.
+- Dividir habitación SA → APARCADO tras Ginés.
+- Madera armarios SA → APARCADO hasta posesión.
+- Propuesta: si Ginés no ha contestado el 18/12, MATAR dividir habitación y madera armarios (se reabren con las llaves).
