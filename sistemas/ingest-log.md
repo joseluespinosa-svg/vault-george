@@ -371,3 +371,14 @@
   > - **Contenido:** solo enlaza a una subcarpeta, `telegram/`, que tiene su propio índice. No hay notas sueltas en el inbox.
   > - **Para qué sirve:** es la puerta de entrada de lo que llega sin clasificar, sobre todo los mensajes y documentos de Telegram.
   > - **Siguiente paso:** abrir `inbox/telegram/INDEX.md` y pasar lo que haya ahí a su sitio (finanzas, proyectos o parking), para que el inbox no se vaya llenando.
+
+## 2026-12-05 04:30
+
+### `INDEX.md`
+- Movido a: `processed/INDEX_20261205_043013.md`
+- Tamaño: 93 chars
+- Resumen:
+  > - Es el índice autogenerado de la carpeta `inbox` del vault (generado el 05/12/2026 a las 04:03).
+  > - No tiene contenido propio: solo enlaza a la subcarpeta `telegram/`, donde van los mensajes y archivos que entran por Telegram.
+  > - Sirve para navegar por el vault, nada más.
+  > - Acción: ninguna sobre este archivo. Si hay algo pendiente de procesar, estará en `inbox/telegram/`.
