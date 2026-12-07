@@ -382,3 +382,14 @@
   > - No tiene contenido propio: solo enlaza a la subcarpeta `telegram/`, donde van los mensajes y archivos que entran por Telegram.
   > - Sirve para navegar por el vault, nada más.
   > - Acción: ninguna sobre este archivo. Si hay algo pendiente de procesar, estará en `inbox/telegram/`.
+
+## 2026-12-06 04:30
+
+### `INDEX.md`
+- Movido a: `processed/INDEX_20261206_043014.md`
+- Tamaño: 93 chars
+- Resumen:
+  > Es el índice automático de la carpeta `inbox/` del vault, generado hoy (06/12/2026) a las 04:03.
+  > - **Qué contiene:** solo un enlace a la subcarpeta `telegram/`, sin notas propias.
+  > - **Para qué sirve:** es la bandeja de entrada. Lo que llega por Telegram se guarda ahí antes de procesarlo.
+  > - **Acción sugerida:** ninguna con este índice. Si `inbox/telegram/` tiene cosas sin clasificar, hay que repasarlas en el barrido del viernes.

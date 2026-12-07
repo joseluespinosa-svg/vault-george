@@ -1,5 +1,5 @@
 # Índice — conversaciones
-_Generado: 2026-12-05 04:03_
+_Generado: 2026-12-06 04:03_
 
 ## Notas
 - [[2026-04-15|Conversación Telegram — 2026-04-15]]
@@ -235,3 +235,4 @@ _Generado: 2026-12-05 04:03_
 - [[2026-12-02|Conversaciones 2026-12-02]]
 - [[2026-12-03|Conversaciones 2026-12-03]]
 - [[2026-12-04|Conversaciones 2026-12-04]]
+- [[2026-12-05|Conversaciones 2026-12-05]]
