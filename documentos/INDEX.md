@@ -1,5 +1,5 @@
 # Índice — documentos
-_Generado: 2026-12-06 04:03_
+_Generado: 2026-12-07 04:03_
 
 ## Subcarpetas
 - [[2026-10/INDEX|2026-10/]]

@@ -393,3 +393,14 @@
   > - **Qué contiene:** solo un enlace a la subcarpeta `telegram/`, sin notas propias.
   > - **Para qué sirve:** es la bandeja de entrada. Lo que llega por Telegram se guarda ahí antes de procesarlo.
   > - **Acción sugerida:** ninguna con este índice. Si `inbox/telegram/` tiene cosas sin clasificar, hay que repasarlas en el barrido del viernes.
+
+## 2026-12-07 04:30
+
+### `INDEX.md`
+- Movido a: `processed/INDEX_20261207_043014.md`
+- Tamaño: 93 chars
+- Resumen:
+  > - Es el índice autogenerado (07/12/2026, 04:03) de la carpeta `inbox` del vault. Lo crea un script, no lo escribió nadie a mano.
+  > - Solo enlaza a una subcarpeta, `telegram/`, con su propio índice. Ahí entra lo que llega por Telegram.
+  > - Sirve para navegar el inbox. No tiene datos ni pendientes.
+  > - Acción: ninguna sobre este archivo. Si hay algo sin procesar, estará en `telegram/INDEX`.

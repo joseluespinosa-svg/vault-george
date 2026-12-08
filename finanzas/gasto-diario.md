@@ -23,3 +23,4 @@ Formato: `FECHA | importe €`
 2026-11-18 | 34€ ESTIMADO (ídem)
 2026-11-19 a 2026-11-25 | 238€ ESTIMADO (34€/día, media Lidl 09/11; sin dato, propuesto 26/11 08:00 para que confirme o corrija)
 2026-11-26 a 2026-12-04 | 306€ ESTIMADO (9 días × 34€, media Lidl 09/11; 21:30 enviado cada día sin respuesta; anotado en barrido 04/12)
+2026-12-06 | 80€ (confirmado por José Luis 07/12, sin desglose)
