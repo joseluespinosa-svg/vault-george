@@ -1,5 +1,5 @@
 # Índice — proyectos/trabajos/formentera-sacha-savines-2026
-_Generado: 2026-12-07 04:03_
+_Generado: 2026-12-08 04:04_
 
 ## Notas
 - [[trabajo|Trabajo: Formentera — Sacha Savines 2026]]

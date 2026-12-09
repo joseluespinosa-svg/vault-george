@@ -1,5 +1,5 @@
 # Índice — proyectos
-_Generado: 2026-12-07 04:03_
+_Generado: 2026-12-08 04:04_
 
 ## Subcarpetas
 - [[busqueda-vivienda/INDEX|busqueda-vivienda/]]
