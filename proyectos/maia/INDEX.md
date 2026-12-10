@@ -1,5 +1,5 @@
 # Índice — proyectos/maia
-_Generado: 2026-12-08 04:04_
+_Generado: 2026-12-09 04:03_
 
 ## Notas
 - [[arquitectura-george-maia|ARQUITECTURA GEORGE ↔ MAIA — Documento fundacional]]

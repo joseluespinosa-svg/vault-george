@@ -416,3 +416,14 @@
   > Sirve para mantener conectado el grafo de Obsidian, así que no hay que tocarlo a mano.
   > 
   > Acción: los mensajes y documentos que entran por Telegram están en `inbox/telegram/`. Ahí puede haber cosas sin procesar, así que revísalo en el próximo barrido semanal, que toca el viernes.
+
+## 2026-12-09 04:30
+
+### `INDEX.md`
+- Movido a: `processed/INDEX_20261209_043014.md`
+- Tamaño: 93 chars
+- Resumen:
+  > Es el índice automático de la carpeta `inbox` del vault, generado el 09/12/2026 a las 04:03.
+  > - Solo contiene un enlace a la subcarpeta `telegram/`, que tiene su propio índice. No hay notas sueltas.
+  > - Sirve para moverse por el vault: es una entrada para llegar a lo que entra por Telegram, no tiene información propia.
+  > - No hace falta hacer nada con este archivo. Si hay algo que procesar, estará en `inbox/telegram/INDEX.md`.

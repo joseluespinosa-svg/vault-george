@@ -1,8 +1,8 @@
 # Checkpoint última sesión
-_Guardado: 2026-12-08 08:00_
+_Guardado: 2026-12-09 04:30_
 
 ## Contexto activo
-- Ver conversación del día: /root/vault/conversaciones/2026-12-08.md
+- Ver conversación del día: /root/vault/conversaciones/2026-12-09.md
 - Trabajo activo: Formentera — Sacha Savines (18/04/2026)
 - Ferry mañana: IBZ→FOR 09:30, Caddy 9757MPX
 
