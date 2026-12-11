@@ -1,5 +1,5 @@
 # Índice — finanzas
-_Generado: 2026-12-09 04:03_
+_Generado: 2026-12-10 04:04_
 
 ## Notas
 - [[2026-07|Finanzas — Julio 2026]]

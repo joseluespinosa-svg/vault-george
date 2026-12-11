@@ -427,3 +427,11 @@
   > - Solo contiene un enlace a la subcarpeta `telegram/`, que tiene su propio índice. No hay notas sueltas.
   > - Sirve para moverse por el vault: es una entrada para llegar a lo que entra por Telegram, no tiene información propia.
   > - No hace falta hacer nada con este archivo. Si hay algo que procesar, estará en `inbox/telegram/INDEX.md`.
+
+## 2026-12-10 04:30
+
+### `INDEX.md`
+- Movido a: `processed/INDEX_20261210_043011.md`
+- Tamaño: 93 chars
+- Resumen:
+  > [Error Claude: sin salida]

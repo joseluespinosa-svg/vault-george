@@ -1,5 +1,5 @@
 # Índice — cerebro
-_Generado: 2026-12-09 04:03_
+_Generado: 2026-12-10 04:04_
 
 ## Notas
 - [[acciones|ACCIONES — Sistema de ejecución]]
