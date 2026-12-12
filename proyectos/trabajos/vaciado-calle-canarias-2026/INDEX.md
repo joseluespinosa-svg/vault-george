@@ -1,5 +1,5 @@
 # Índice — proyectos/trabajos/vaciado-calle-canarias-2026
-_Generado: 2026-12-10 04:04_
+_Generado: 2026-12-11 04:03_
 
 ## Notas
 - [[trabajo|Trabajo: Vaciado Calle Canarias]]
